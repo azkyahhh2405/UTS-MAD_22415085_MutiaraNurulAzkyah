@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">MrPotatto.App</string>
+    <string name="nama_mahasiswa">Mutiara Nurul Azkyah</string>
+    <string name="nim_mahasiswa">22415085</string>
+    <string name="judul_aplikasi">MrPotatto</string>
+    <string name="subjudul">Make Your Own Potato!</string>
+    <string name="label_hat">Topi</string>
+    <string name="label_eyebrows">Alis</string>
+    <string name="label_nose">hidung</string>
+    <string name="label_ears">Telinga</string>
+    <string name="label_arms">Tangan</string>
+</resources>

@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:background="#FAF8F3"
+    tools:context=".MainActivity">
+
+    <!-- KOLOM KIRI: IDENTITAS MAHASISWA -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="6dp">
+
+        <ImageView
+            android:id="@+id/imgProfil"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/foto_profil"
+            android:scaleType="centerCrop"
+            android:contentDescription="Foto Profil" />
+
+        <TextView
+            android:id="@+id/tvNama"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mutiara Nurul Azkyah"
+            android:textColor="#5C4033"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/tvNim"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="22415085"
+            android:textColor="#5C4033"
+            android:textSize="13sp" />
+
+    </LinearLayout>
+
+    <!-- KOLOM TENGAH: KARAKTER MRPOTATO -->
+    <FrameLayout
+        android:id="@+id/framePotato"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1.8"
+        android:layout_gravity="center">
+
+        <ImageView
+            android:id="@+id/imgBody"
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:layout_gravity="center"
+            android:src="@drawable/body"
+            android:scaleType="fitCenter"
+            android:contentDescription="Tubuh kentang" />
+
+        <ImageView
+            android:id="@+id/imgEars"
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ears"
+            android:scaleType="fitCenter"
+            android:contentDescription="Telinga" />
+
+        <ImageView
+            android:id="@+id/imgArms"
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:layout_gravity="center"
+            android:src="@drawable/arms"
+            android:scaleType="fitCenter"
+            android:contentDescription="Tangan" />
+
+        <ImageView
+            android:id="@+id/imgShoes"
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:layout_gravity="center"
+            android:src="@drawable/shoes"
+            android:scaleType="fitCenter"
+            android:contentDescription="Sepatu" />
+
+        <ImageView
+            android:id="@+id/imgEyes"
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:layout_gravity="center"
+            android:src="@drawable/eyes"
+            android:scaleType="fitCenter"
+            android:contentDescription="Mata" />
+
+        <ImageView
+            android:id="@+id/imgMouth"
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:layout_gravity="center"
+            android:src="@drawable/mouth"
+            android:scaleType="fitCenter"
+            android:contentDescription="Mulut" />
+
+        <ImageView
+            android:id="@+id/imgEyebrows"
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:layout_gravity="center"
+            android:src="@drawable/eyebrows"
+            android:scaleType="fitCenter"
+            android:contentDescription="Alis" />
+
+        <ImageView
+            android:id="@+id/imgMustache"
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:layout_gravity="center"
+            android:src="@drawable/mustache"
+            android:scaleType="fitCenter"
+            android:contentDescription="Kumis" />
+
+        <ImageView
+            android:id="@+id/imgNose"
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:layout_gravity="center"
+            android:src="@drawable/nose"
+            android:scaleType="fitCenter"
+            android:contentDescription="Hidung" />
+
+        <ImageView
+            android:id="@+id/imgGlasses"
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:layout_gravity="center"
+            android:src="@drawable/glasses"
+            android:scaleType="fitCenter"
+            android:contentDescription="Kacamata" />
+
+        <ImageView
+            android:id="@+id/imgHat"
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:layout_gravity="center"
+            android:src="@drawable/hat"
+            android:scaleType="fitCenter"
+            android:contentDescription="Topi" />
+
+    </FrameLayout>
+
+    <!-- KOLOM KANAN: PILIHAN AKSESORI + TOMBOL -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1.4"
+        android:orientation="vertical"
+        android:padding="6dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pilih Aksesori"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#795638"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Area Checkbox dibuat bisa di-scroll agar tidak mendorong tombol ke bawah -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <CheckBox
+                    android:id="@+id/cbHat"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Topi"
+                    android:checked="true" />
+
+                <CheckBox
+                    android:id="@+id/cbEyebrows"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Alis"
+                    android:checked="true" />
+
+                <CheckBox
+                    android:id="@+id/cbNose"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Hidung"
+                    android:checked="true" />
+
+                <CheckBox
+                    android:id="@+id/cbEars"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Telinga"
+                    android:checked="true" />
+
+                <CheckBox
+                    android:id="@+id/cbArms"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Tangan"
+                    android:checked="true" />
+
+                <CheckBox
+                    android:id="@+id/cbMouth"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Mulut"
+                    android:checked="true" />
+
+                <CheckBox
+                    android:id="@+id/cbEyes"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Mata"
+                    android:checked="true" />
+
+                <CheckBox
+                    android:id="@+id/cbMustache"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Kumis"
+                    android:checked="true" />
+
+                <CheckBox
+                    android:id="@+id/cbGlasses"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Kacamata"
+                    android:checked="true" />
+
+                <CheckBox
+                    android:id="@+id/cbShoes"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sepatu"
+                    android:checked="true" />
+
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- Dua tombol tetap diam dan utuh di bawah -->
+        <Button
+            android:id="@+id/btnShowAll"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:paddingHorizontal="4dp"
+            android:text="Tampilkan Semua"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btnHideAll"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:paddingHorizontal="4dp"
+            android:text="Sembunyikan Semua"
+            android:textSize="11sp" />
+
+    </LinearLayout>
+
+</LinearLayout>
